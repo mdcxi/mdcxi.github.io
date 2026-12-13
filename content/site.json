@@ -1,0 +1,693 @@
+{
+  "name": "Huong Chu",
+  "tagline": "A YOUNG PASSIONATE GAMER",
+  "hero_video": "assets/video/hero.mp4",
+  "hero_poster": "assets/ui/hero-poster.jpg",
+  "hero_image": "assets/ui/hero-girl.jpg",
+  "logo": "assets/ui/logo.png",
+  "logo_alt": "assets/ui/logo-alt.png",
+  "nav_bar": "assets/ui/nav-bar.png",
+  "about": {
+    "eyebrow": "GAME PRODUCT OWNER SPECIALIZED IN GAME DESIGN",
+    "photo": "assets/ui/profile-v2.jpg",
+    "body_html": "<strong>Elden Ring</strong> hooked me because every defeat teaches you something — that loop of failing, learning and finally mastering a challenge is what I chase as a designer. Over 3 years as a <strong>Game Designer</strong> and <strong>Product Owner</strong>, I've shipped 10+ games with 5M+ downloads, and each one starts with one question: <em>why would a player come back tomorrow?</em> In <strong>Monkey Island</strong> it's the itch to discover what's behind the next level; in <strong>Idle Hunter</strong>, a pile of rewards waiting every time you return; in <strong>Last War</strong>, watching your army grow stronger. After every release I dig into playtests and player data, keep what works and rebuild what doesn't — always learning, one iteration at a time.",
+    "stats": [
+      [
+        "Years of Experience",
+        "3"
+      ],
+      [
+        "Games Designed",
+        "10+"
+      ],
+      [
+        "Professional Projects",
+        "10+"
+      ],
+      [
+        "Downloads",
+        "5M+"
+      ]
+    ]
+  },
+  "personal_intro": "My most cherished personal projects, detailed below, are single-player focused and combine narrative with gameplay. I worked on these projects between 2022 and 2023 to learn and practice skills essential for joining the gaming industry. In 2024, I aim to delve into advanced game design concepts, particularly within the Action RPG genre (my favorite).",
+  "contact": {
+    "email": "huongchu.job@gmail.com",
+    "phone": "+84 395 593 594",
+    "linkedin": "https://www.linkedin.com/in/huong-chu-68358a230/",
+    "twitter": "https://twitter.com/ChuHuongchu11",
+    "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99120.99097891494!2d106.71566454364871!3d10.828270246992583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3175289f02a8eae9%3A0x34ec9d90e055cde3!2zQsOsbmggVGjhuqFuaCwgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1701365790753!5m2!1svi!2s"
+  },
+  "cv": "assets/doc/huong-chu-cv.pdf",
+  "footer": "2026 by",
+  "form_endpoint": "https://formsubmit.co/ajax/huongchu.job@gmail.com",
+  "games": [
+    {
+      "section": "games",
+      "slug": "cozy-farm-pixel-harvest",
+      "card_name": "cozy farm: pixel harvest",
+      "role": "Product Owner | Game Designer",
+      "genre": "Simulation",
+      "card_image": "assets/img/cozy-farm-pixel-harvest.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Cozy Farm: Pixel Harvest",
+      "about": "Cozy Farm: Pixel Harvest is a relaxing farm sim in crisp, bright pixel art. Players plant and harvest crops, raise hens, cows, pigs and sheep, and turn their harvest into goods like bread, sugar and juice. Fill orders from the Order Board, design a dream farm with buildings and decorations, and visit friends' farms, with pug guard dogs chasing away crop thieves along the way.",
+      "video": "assets/video/cozy-farm-asmr-landscape-15s.mp4",
+      "poster": "assets/img/cozy-farm-gameplay-poster.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.cozy.farm.pixel.harvest"
+        }
+      ],
+      "feature": "assets/img/cozy-farm-characters.png",
+      "media": [
+        "assets/img/cozy-farm-media-1.jpg",
+        "assets/img/cozy-farm-media-2.jpg",
+        "assets/img/cozy-farm-media-3.jpg",
+        "assets/img/cozy-farm-media-4.jpg",
+        "assets/img/cozy-farm-media-5.jpg",
+        "assets/img/cozy-farm-media-6.jpg"
+      ],
+      "media_layout": "landscape",
+      "pixel_art": true,
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "bomby-party-splash-battle",
+      "card_name": "bomby party: splash battle",
+      "role": "Product Owner | Game Designer",
+      "genre": "Online PvP",
+      "card_image": "assets/img/bomby-party-splash-battle.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Bomby Party: Splash Battle",
+      "about": "Bomby Party: Splash Battle is a fast-paced online PvP game of strategic water balloon battles. Players place balloons, set clever traps and dodge enemy attacks across competitive matches, chaotic Battle Royale, co-op boss fights and limited-time modes. Collect cute Bombers from Blindboxes, unlock costumes through events and the Bomber Pass, build and decorate your own home, and team up with friends to climb the ranks and become the ultimate champion.",
+      "video": "assets/video/bomby-party-gameplay-landscape-16s.mp4",
+      "poster": "assets/img/bomby-party-gameplay-poster.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.bomber.party.blast.puzzle"
+        }
+      ],
+      "feature": "assets/img/bomby-party-characters.png",
+      "media": [
+        "assets/img/bomby-party-media-1.jpg",
+        "assets/img/bomby-party-media-3.jpg",
+        "assets/img/bomby-party-media-5.jpg",
+        "assets/img/bomby-party-media-2.jpg",
+        "assets/img/bomby-party-media-4.jpg",
+        "assets/img/bomby-party-media-6.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "last-war-zombie-survival",
+      "card_name": "Last War: Zombie Survival",
+      "role": "Product Owner | Game Designer",
+      "genre": "Strategy",
+      "card_image": "assets/img/24015e-icon-1.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Last War: Zombie Survival",
+      "about": "Last War: Zombie Survival is a post-apocalyptic strategy game where players command an army against endless zombie hordes. Through tactical decision-making, army progression, and resource optimization, players must adapt to an ever-changing battlefield and fight for humanity's survival.",
+      "video": "assets/video/57fab7-lastz-fail2-landscape-16s-mp4.mp4",
+      "poster": "assets/img/57fab7-lastz-fail2-landscape-16s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.last.war.zombie.survival.z&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/last-war-soldier-boards.png",
+      "media": [
+        "assets/img/c0eca6-screenshot-2026-06-09-20-42-18-704-com-last-war-zo.jpg",
+        "assets/img/cff843-screenshot-2026-06-09-20-46-08-422-com-last-war-zo.jpg",
+        "assets/img/d6caef-screenshot-2026-06-09-20-48-44-225-com-last-war-zo.jpg",
+        "assets/img/d947c6-screenshot-2026-06-09-21-06-17-700-com-last-war-zo.jpg",
+        "assets/img/feb6bd-screenshot-2026-06-09-21-08-53-287-com-last-war-zo.jpg",
+        "assets/img/ecf6b4-screenshot-2026-06-09-20-58-38-846-com-last-war-zo.jpg"
+      ],
+      "media_layout": "portrait",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "stack-jam-match-connect",
+      "card_name": "STACK JAM: MATCH CONNECT",
+      "role": "Product Owner | Game Designer",
+      "genre": "Puzzle",
+      "card_image": "assets/img/5a8276-icon.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Stack Jam: Match Connect",
+      "about": "Stack Jam: Match Connect is a casual puzzle game that combines strategic stacking mechanics with satisfying matching gameplay. Players must carefully organize and stack various items, then connect identical objects to clear the board and create powerful chain reactions.",
+      "video": "assets/video/c190d4-stackjamp-level12-landscape-15s-mp4.mp4",
+      "poster": "assets/img/c190d4-stackjamp-level12-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.stack.tile.connect.jam.master&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/stack-jam-cards.png",
+      "media": [
+        "assets/img/dd24cf-screenshot-2026-06-21-01-50-04-655-com-stack-tile-.jpg",
+        "assets/img/1de752-screenshot-2026-06-21-01-59-37-257-com-stack-tile-.jpg",
+        "assets/img/2e7c7b-screenshot-2026-06-21-01-57-04-055-com-stack-tile-.jpg",
+        "assets/img/bab406-screenshot-2026-06-21-01-59-43-155-com-stack-tile-.jpg",
+        "assets/img/8a5a7c-screenshot-2026-06-21-02-05-11-273-com-stack-tile-.jpg",
+        "assets/img/4f2630-screenshot-2026-06-21-01-59-29-014-com-stack-tile-.jpg"
+      ],
+      "media_layout": "portrait",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "bike-racing-moto-race-extreme",
+      "card_name": "BIKE RACING: MOTO RACE EXTREME",
+      "role": "Product Owner | Game Designer",
+      "genre": "Racing",
+      "card_image": "assets/img/ae6ec6-icon-512-x-512.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Bike Racing: Moto Race Extreme",
+      "about": "Moto Race Extreme is a physics-based motorcycle racing game that challenges players to navigate dangerous obstacle-filled tracks at high speed. Combining precise controls with momentum-driven gameplay, players must overcome deadly hazards, perform daring maneuvers, and maintain control through increasingly demanding courses.",
+      "video": "assets/video/8bb5f5-bmwracing-gameplay-landscape-15s-mp4.mp4",
+      "poster": "assets/img/8bb5f5-bmwracing-gameplay-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.moto.bmw.racing.parkour&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/bike-racing-riders-bridge.png",
+      "media": [
+        "assets/img/21f27f-artboard-1.jpg",
+        "assets/img/a9be52-screenshot-2026-06-21-at-09-35-10.jpg",
+        "assets/img/1b27db-1-1.jpg",
+        "assets/img/7711a9-2.jpg",
+        "assets/img/788b10-3.jpg",
+        "assets/img/9ae393-4.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "draw-one-part",
+      "card_name": "DRAW ONE PART: FUNNY TWIST",
+      "role": "Product Owner | Game Designer",
+      "genre": "Casual",
+      "card_image": "assets/img/6dadab-icon-512-x-512-2.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Draw One Part",
+      "about": "Draw One Part: Funny Twist is a casual puzzle game that combines classic drawing mechanics with humorous storytelling. In each level, players are presented with an incomplete scene and must draw the missing element to reveal the solution and complete the story.",
+      "video": "assets/video/7f388a-drawonepart-bathroom-landscape-15s-mp4.mp4",
+      "poster": "assets/img/7f388a-drawonepart-bathroom-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.draw.story.funny.one.part&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/draw-one-part-characters.png",
+      "media": [
+        "assets/img/aba32b-screenshot-2026-06-21-11-14-34-946-com-draw-story-.jpg",
+        "assets/img/259642-screenshot-2026-06-21-11-14-49-002-com-draw-story-.jpg",
+        "assets/img/aec194-1.jpg",
+        "assets/img/d1e3d3-2.jpg",
+        "assets/img/78f144-4.jpg",
+        "assets/img/a7a6f5-5.jpg"
+      ],
+      "media_layout": "portrait",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "tank-classic-battle-city-1990",
+      "card_name": "TANK CLASSIC: BATTLE CITY 1990",
+      "role": "Product Owner | Game Designer",
+      "genre": "Arcade",
+      "card_image": "assets/img/c5e63c-1-1200x1200-gg.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Tank Classic: Battle City 1990",
+      "about": "Tank Classic: Battle City 1990 is an arcade-style tank shooter inspired by the timeless gameplay of classic tank battle games. Players take command of a powerful tank and must defend the Eagle Base against waves of enemy forces while navigating maze-like battlefields filled with destructible obstacles.",
+      "video": "assets/video/1d5d3f-tank1990-gameplay-square-15s-mp4.mp4",
+      "poster": "assets/img/1d5d3f-tank1990-gameplay-square-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.tank.classic.battle.city1990&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/538e99-feature-graphic.jpg",
+      "media": [
+        "assets/img/f32f3a-1-1920x1080.jpg",
+        "assets/img/f7508c-2-1920x1080.jpg",
+        "assets/img/92340f-4-1920x1080.jpg",
+        "assets/img/c62f13-screenshot-1.jpg",
+        "assets/img/cdacbf-5-1920x1080.jpg",
+        "assets/img/db14af-3-1920x1080.jpg"
+      ],
+      "media_layout": "landscape"
+    },
+    {
+      "section": "games",
+      "slug": "shock-legend-of-stickman",
+      "card_name": "SHOCK: LEGEND OF STICKMAN",
+      "role": "Product Owner | Game Designer",
+      "genre": "Action Adventure",
+      "card_image": "assets/img/16d022-1-1200x1200.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Shock: Legend of Stickman",
+      "about": "Shock: Legend of Stickman is a fast-paced 2D action fighting game that brings classic side-scrolling combat to modern mobile devices. Players take control of a customizable stickman warrior and battle through increasingly challenging levels filled with enemies, obstacles, and intense encounters.",
+      "video": "assets/video/ce07bc-shocklegendofstickman-nogameplaynew-landscape-15s-.mp4",
+      "poster": "assets/img/ce07bc-shocklegendofstickman-nogameplaynew-landscape-15s-.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.shock.legend.of.stickman&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/ac5a2d-2-1200x627.jpg",
+      "media": [
+        "assets/img/bc9cb3-screenshot-2026-06-21-at-11-57-53.jpg",
+        "assets/img/7ade79-screenshot-2026-06-21-at-11-58-44.jpg",
+        "assets/img/79be3d-screenshot-2026-06-21-at-11-58-27.jpg",
+        "assets/img/75237c-screenshot-2026-06-21-at-11-58-58.jpg",
+        "assets/img/cfde0a-screenshot-2026-06-21-at-12-02-48.jpg",
+        "assets/img/22e194-screenshot-2026-06-21-at-11-59-11.jpg"
+      ],
+      "media_layout": "landscape"
+    },
+    {
+      "section": "games",
+      "slug": "metal-fire-space-invader",
+      "card_name": "METAL FIRE: SPACE INVADER",
+      "role": "Product Owner | Game Designer",
+      "genre": "Action Adventure",
+      "card_image": "assets/img/710412-img-20260621-165336.png",
+      "badges": [
+        "ios",
+        "android"
+      ],
+      "title": "Metal Fire: Space Invader",
+      "about": "Metal Fire: Space Invader is a fast-paced 2D action platformer that combines classic run-and-gun gameplay with thrilling sci-fi adventures across mysterious worlds. Players take control of a brave soldier on a dangerous mission through alien landscapes, hidden tunnels, and enemy-infested environments filled with challenges and secrets.",
+      "video": "assets/video/ea9d03-impostor-metal-landscape-15s-1-mp4.mp4",
+      "poster": "assets/img/ea9d03-impostor-metal-landscape-15s-1-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "ios",
+          "url": "https://apps.apple.com/vn/app/metal-shooter-gun-run/id6462793159"
+        },
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.mgif.metal.shooter&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/metal-fire-heroines.png",
+      "media": [
+        "assets/img/eac904-f1-1.jpg",
+        "assets/img/2e0bcd-1.jpg",
+        "assets/img/26f11d-3.jpg",
+        "assets/img/5d236c-4.jpg",
+        "assets/img/d9fb24-2.jpg",
+        "assets/img/b6c9de-5-1.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "monkey-island-banana-kong",
+      "card_name": "Monkey ISLAND: BANANA & KONG",
+      "role": "Product Owner | Game Designer",
+      "genre": "Adventure",
+      "card_image": "assets/img/99f761-image1-1200x1200.png",
+      "badges": [
+        "ios",
+        "android"
+      ],
+      "title": "Monkey Island: Banana & Kong",
+      "about": "Monkey Island: Banana & Kong is a colorful 2D side-scrolling platformer that takes players on an exciting adventure through vibrant tropical environments filled with obstacles, hidden treasures, and challenging enemies. Players take control of a lovable monkey hero as they jump, run, and explore a variety of beautifully designed levels in search of adventure.",
+      "video": "assets/video/29b9d2-monkeyisland-gameplay-mix-landscape-15s-mp4.mp4",
+      "poster": "assets/img/29b9d2-monkeyisland-gameplay-mix-landscape-15s-poster-000.jpg",
+      "downloads": [
+        {
+          "store": "ios",
+          "url": "https://apps.apple.com/vn/app/monkey-island-banana-kong/id6754965343"
+        },
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.monkey.island.journey.platformer&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/monkey-island-cutout.png",
+      "media": [
+        "assets/img/feb431-screenshot-2026-06-21-at-17-20-40.jpg",
+        "assets/img/84830e-screenshot-2026-06-21-at-17-21-13.jpg",
+        "assets/img/becd5b-screenshot-2026-06-21-at-17-20-24.jpg",
+        "assets/img/29fd07-screenshot-2026-06-21-at-17-21-27.jpg",
+        "assets/img/e78eb7-screenshot-2026-06-21-at-17-20-50.jpg",
+        "assets/img/d76fed-screenshot-2026-06-21-at-17-25-10.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "goods-sort-3d-sorting-puzzle",
+      "card_name": "Goods Sort: 3D Sorting Puzzle",
+      "role": "Product Owner | Game Designer",
+      "genre": "Puzzle",
+      "card_image": "assets/img/7ecb8b-icon-2.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Goods Sort: 3D Sorting Puzzle",
+      "about": "Goods Sort: 3D Sorting Puzzle is a relaxing and addictive match-3 puzzle game that challenges players to organize, sort, and match a wide variety of everyday items across colorful shelves and storage spaces. Combining satisfying sorting mechanics with engaging puzzle gameplay, the game offers a fun experience that is easy to learn yet increasingly rewarding to master.",
+      "video": "assets/video/2209aa-vid-20260621-161139-mp4.mp4",
+      "poster": "assets/img/2209aa-vid-20260621-161139-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "status": "In Development"
+        }
+      ],
+      "feature": "assets/img/ec3632-chatgpt-image-jun-21-2026-05-47-22-pm.jpg",
+      "media": [
+        "assets/img/a23cd2-screenshot-2026-06-21-15-31-52-061-com-goods-sort-.jpg",
+        "assets/img/f2e446-screenshot-2026-06-21-15-32-00-937-com-goods-sort-.jpg",
+        "assets/img/a23af1-screenshot-2026-06-21-15-32-40-254-com-goods-sort-.jpg",
+        "assets/img/3829ac-screenshot-2026-06-21-15-33-00-715-com-goods-sort-.jpg",
+        "assets/img/2aff9b-screenshot-2026-06-21-15-32-24-103-com-goods-sort-.jpg",
+        "assets/img/9a4938-abc.jpg"
+      ],
+      "media_layout": "portrait"
+    },
+    {
+      "section": "games",
+      "slug": "shadow-hero-dark-sword-rpg",
+      "card_name": "SHADOW HERO: DARK SWORD RPG",
+      "role": "Product Owner | Game Designer",
+      "genre": "Action RPG",
+      "card_image": "assets/img/6f452c-2-1200x1200-1.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Shadow Hero: Dark Sword RPG",
+      "about": "Shadow Hero: Dark Sword RPG is a side-scrolling action RPG that combines fast-paced sword combat, character progression, and a dark fantasy narrative. Players take on the role of a shadow warrior who must uncover the secrets behind a fallen kingdom while battling powerful enemies and restoring balance to a world consumed by corruption.",
+      "video": "assets/video/a45d23-shadowdevil-1-landscape-15s-mp4.mp4",
+      "poster": "assets/img/a45d23-shadowdevil-1-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.action.black.slayer.fighter.shadow&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/e22e6c-3-1200x627.jpg",
+      "media": [
+        "assets/img/75767d-4.jpg",
+        "assets/img/d2ddbb-1024x500.jpg",
+        "assets/img/545555-artboard-1-3.jpg",
+        "assets/img/afd2cd-unnamed.jpg",
+        "assets/img/7bccd8-unnamed-1.jpg",
+        "assets/img/b6ac0f-2.jpg"
+      ],
+      "media_layout": "landscape"
+    },
+    {
+      "section": "games",
+      "slug": "idle-hunter-eternal-dream",
+      "card_name": "IDLE HUNTER: ETERNAL DREAM",
+      "role": "Game Designer",
+      "genre": "Idle RPG",
+      "card_image": "assets/img/51713e-image1-1200x1200-1.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Idle Hunter: Eternal Dream",
+      "about": "Idle Hunter: Eternal Soul is an idle RPG that combines automated progression, hero collection, and long-term character development. Players build a team of powerful heroes who continue battling enemies, gathering resources, and earning rewards even while offline.",
+      "video": "assets/video/26dbe3-idle-hunter-create-hero-square-15s-mp4.mp4",
+      "poster": "assets/img/26dbe3-idle-hunter-create-hero-square-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.afk.idle.hunter.eternal.soul&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/7b95b1-1-3.jpg",
+      "media": [
+        "assets/img/ded4a7-iphone-6-9-inch-1.jpg",
+        "assets/img/b0569d-iphone-6-9-inch.jpg",
+        "assets/img/b05be7-7-2.jpg",
+        "assets/img/c7b14b-screenshot-1.jpg",
+        "assets/img/deec8a-4-1.jpg",
+        "assets/img/9ea3bd-5-2.jpg"
+      ],
+      "media_layout": "portrait"
+    },
+    {
+      "section": "games",
+      "slug": "cell-hero-hollow-survival",
+      "card_name": "CELL HERO: HOLLOW SURVIVAL",
+      "role": "Game Designer",
+      "genre": "Action Adventure",
+      "card_image": "assets/img/7832d2-1.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Cell Hero: Hollow Survival",
+      "about": "Cell Hero: Hollow Survival is a rogue-lite action platformer that combines fast-paced hack-and-slash combat, challenging traversal mechanics, and meaningful player progression. Set in a dark and mysterious world, players take control of a fallen hero whose fate is shaped by every choice, upgrade, and battle encountered along the way.",
+      "video": "assets/video/afe7ee-roguelite-youtube-landscape-15s-mp4.mp4",
+      "poster": "assets/img/afe7ee-roguelite-youtube-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.legacy.platformer.action.rogue.lite&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/15b40f-unnamed-2.jpg",
+      "media": [
+        "assets/img/b85cfc-5-1.jpg",
+        "assets/img/c73284-6-1.jpg",
+        "assets/img/f44dc4-7-1.jpg",
+        "assets/img/9321b3-2.jpg",
+        "assets/img/b16584-3.jpg",
+        "assets/img/c62cb4-1.jpg"
+      ],
+      "media_layout": "landscape"
+    },
+    {
+      "section": "games",
+      "slug": "match-master-connect-group",
+      "card_name": "MATCH MASTER: CONNECT GROUP",
+      "role": "Game Designer",
+      "genre": "Puzzle",
+      "card_image": "assets/img/122770-match-master-icon-test-2.jpg",
+      "badges": [
+        "ios",
+        "android"
+      ],
+      "title": "Match Master: Connect Group",
+      "about": "Match Master: Connect Group is a visual puzzle game that challenges players to identify hidden connections between images and organize them into meaningful categories. Instead of relying on words or text clues, players must use observation, logic, and pattern recognition to discover relationships between a wide variety of visual elements.",
+      "video": "assets/video/c6a9ce-connectmaster-travel-landscape-15s-mp4.mp4",
+      "poster": "assets/img/c6a9ce-connectmaster-travel-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "ios",
+          "url": "https://apps.apple.com/vn/app/match-master-connect-group/id6759631883"
+        },
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.match.connect.master&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/match-master-board-character.png",
+      "media": [
+        "assets/img/b26855-screenshot-2026-06-21-13-08-33-461-com-match-conne.jpg",
+        "assets/img/94301f-screenshot-2026-06-21-13-08-17-629-com-match-conne.jpg",
+        "assets/img/df88a3-screenshot-2026-06-21-13-09-42-795-com-match-conne.jpg",
+        "assets/img/f5f7fd-screenshot-2026-06-21-13-09-49-907-com-match-conne.jpg",
+        "assets/img/aacc80-screenshot-2026-06-21-13-11-23-964-com-match-conne.jpg",
+        "assets/img/442263-screenshot-2026-06-21-13-08-26-036-com-match-conne.jpg"
+      ],
+      "media_layout": "portrait",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "tricky-level-trap-devil-room",
+      "card_name": "TRICKY LEVEL: TRAP DEVIL ROOM",
+      "role": "Game Designer",
+      "genre": "Puzzle Adventure",
+      "card_image": "assets/img/90a1fe-2-1200x1200-2.jpg",
+      "badges": [
+        "android"
+      ],
+      "title": "Tricky Level: Trap Devil Room",
+      "about": "Tricky Cat: Trap Devil Room is a puzzle-platformer adventure that challenges players to escape a series of trap-filled rooms through clever thinking, exploration, and problem-solving. Players take control of a determined cat navigating a mysterious castle filled with hidden mechanisms, deceptive obstacles, and increasingly complex puzzles.",
+      "video": "assets/video/e44056-trickylevel-hide-landscape-15s-mp4.mp4",
+      "poster": "assets/img/e44056-trickylevel-hide-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.arcade.puzzle.tricky.cat.catsle&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/tricky-cat-chase.png",
+      "media": [
+        "assets/img/9fda56-1024x500.jpg",
+        "assets/img/bed98b-4.jpg",
+        "assets/img/d5a33a-5.jpg",
+        "assets/img/1feef8-3.jpg",
+        "assets/img/f69d53-2.jpg",
+        "assets/img/d5a31a-1.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "games",
+      "slug": "epic-heroes-eternal-dream",
+      "card_name": "epic heroes: eternal dream",
+      "role": "Product Owner",
+      "genre": "RPG",
+      "card_image": "assets/img/6ba59f-img-20260620-153242.png",
+      "badges": [
+        "android"
+      ],
+      "title": "Epic Heroes: Eternal Dream",
+      "about": "Epic Heroes: Eternal Dream is a fantasy RPG that combines hero collection, strategic turn-based combat, and world exploration in a charming universe. Players embark on an epic journey through a magical realm threatened by darkness, assembling a team of unique heroes to uncover ancient secrets and restore balance to the land.",
+      "video": "assets/video/6a88b4-rumbleheroes-gameplay-landscape-15s-mp4.mp4",
+      "poster": "assets/img/6a88b4-rumbleheroes-gameplay-landscape-15s-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.rumble.hero.action.squad&pcampaignid=web_share"
+        }
+      ],
+      "feature": "assets/img/81ff7a-3-1200x627-1.jpg",
+      "media": [
+        "assets/img/1fa6ee-sc-1.jpg",
+        "assets/img/2f991c-sc-2.jpg",
+        "assets/img/d2a29e-sc-3.jpg",
+        "assets/img/1fa900-sc-5.jpg",
+        "assets/img/d07d95-sc-6.jpg",
+        "assets/img/9177d3-sc-4.jpg"
+      ],
+      "media_layout": "portrait"
+    },
+    {
+      "section": "personal",
+      "slug": "as-your-last-day",
+      "card_name": "AS YOUR LAST DAY",
+      "role": "Game Developer | Game Designer",
+      "genre": "First Person Shooter",
+      "card_image": "assets/img/1e1ffb-as-ur.jpg",
+      "badges": [
+        "windows"
+      ],
+      "title": "As Your Last Day",
+      "about": "As Your Last Day is a first-person shooter survival game set in a world overrun by relentless zombies. Armed with a limited arsenal and scarce resources, players must fight their way through hostile environments while managing ammunition carefully and staying one step ahead of the undead threat.",
+      "video": "assets/video/290789-655f94dbf68f5b94b41b3ce9-1700735543348666-mp4.mp4",
+      "poster": "assets/img/290789-655f94dbf68f5b94b41b3ce9-1700735543348666-poster-0.jpg",
+      "downloads": [
+        {
+          "store": "itch",
+          "url": "https://unforgettabledream.itch.io/as-your-last-day"
+        }
+      ],
+      "feature": "assets/img/as-your-last-day-title.png",
+      "media": [
+        "assets/img/4204bd-ayld2.jpg",
+        "assets/img/d22003-ayld1.jpg",
+        "assets/img/fc1352-ayld4.jpg",
+        "assets/img/fc1383-aylld.jpg",
+        "assets/img/2abbf8-ayld3.jpg",
+        "assets/img/bb0640-ayld5.jpg"
+      ],
+      "media_layout": "landscape",
+      "feature_cutout": true
+    },
+    {
+      "section": "personal",
+      "slug": "sunny-kingdom",
+      "card_name": "SUNNY KINGDOM",
+      "role": "Game Developer | Game Designer",
+      "genre": "Open World",
+      "card_image": "assets/img/f82bff-655b74b148d07c5da0f0ccd1-sunny-kingdom-2.jpg",
+      "badges": [
+        "windows"
+      ],
+      "title": "Sunny Kingdom",
+      "about": "Sunny Kingdom is a 3D open-world adventure RPG set in a magical realm where two powerful kingdoms stand on the brink of war. Once a prosperous land protected by ancient relics and generations of noble rulers, Sunny Kingdom now faces its greatest threat as dark forces rise from the neighboring kingdom of Odyssey.",
+      "video": "assets/video/47f27e-0621-mp4.mp4",
+      "poster": "assets/img/47f27e-0621-poster-0000000.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "status": "In Development"
+        }
+      ],
+      "feature": "assets/img/df4f00-screen-shot-2023-11-23-at-23-49-06.jpg",
+      "media": [
+        "assets/img/a8abf1-20.jpg",
+        "assets/img/b5b17c-screen-shot-2023-11-17-at-13-09-32.jpg",
+        "assets/img/250196-screen-shot-2023-11-17-at-13-09-43.jpg",
+        "assets/img/849bf2-screen-shot-2023-11-17-at-13-10-11.jpg",
+        "assets/img/bd11a8-screenshot-2026-06-21-at-15-19-06.jpg",
+        "assets/img/d46a40-screenshot-2026-06-21-at-15-18-38.jpg"
+      ],
+      "media_layout": "landscape"
+    },
+    {
+      "section": "personal",
+      "slug": "honkai-impakt-but-tps",
+      "card_name": "HONKAI IMPACT BUT TPS",
+      "role": "Game Developer | Game Designer",
+      "genre": "Third Person Shooter",
+      "card_image": "assets/img/b3a8b7-chatgpt-image-jun-21-2026-03-47-55-pm.jpg",
+      "badges": [
+        "windows"
+      ],
+      "title": "Honkai Impakt but TPS",
+      "about": "Step into a fast-paced sci-fi battlefield in Honkai Impact but TPS, a third-person shooter that combines stylish anime-inspired characters with intense action combat. Fight your way through futuristic facilities, battle powerful enemies, and complete dangerous missions across a world threatened by mysterious forces.",
+      "video": "assets/video/80d079-gameplay-demo-1-1-online-video-cutter-com-1-mp4.mp4",
+      "poster": "assets/img/80d079-gameplay-demo-1-1-online-video-cutter-com-1-poster.jpg",
+      "downloads": [
+        {
+          "store": "android",
+          "status": "In Development"
+        }
+      ],
+      "feature": "assets/img/36f0fe-chatgpt-image-jun-21-2026-06-10-11-pm.jpg",
+      "media": [
+        "assets/img/ffdabc-screenshot-2026-06-21-at-17-57-41.jpg",
+        "assets/img/af5498-screenshot-2026-06-21-at-18-04-42.jpg",
+        "assets/img/d08125-screenshot-2026-06-21-at-17-56-57.jpg",
+        "assets/img/dd6807-screenshot-2026-06-21-at-17-57-06.jpg",
+        "assets/img/9d590d-screenshot-2026-06-21-at-17-57-13.jpg",
+        "assets/img/9d58ef-screenshot-2026-06-21-at-17-57-23.jpg"
+      ],
+      "media_layout": "landscape"
+    }
+  ]
+}

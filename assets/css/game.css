@@ -1,0 +1,221 @@
+/* Game layer — loaded only when GAME_LAYER = True in tools/build.py */
+/* ==========================================================================
+   GAME LAYER — Press Start, HUD / XP, toasts, cursor, hero overlay, stages
+   ========================================================================== */
+:root { --pixel: "Press Start 2P", monospace; }
+
+/* ---------- Stage labels ---------- */
+.stage-label {
+  display: inline-flex; align-items: center; gap: .6rem; margin-bottom: 18px;
+  font-family: var(--pixel); font-size: 11px; line-height: 1; letter-spacing: 1px;
+  color: var(--orange); text-transform: uppercase;
+}
+.stage-label::before { content: ""; width: 26px; height: 2px; background: var(--orange); }
+.stage-label .counter { color: #fff; opacity: .7; margin-left: .4rem; }
+.contact .stage-label { color: var(--orange); }
+
+/* ---------- Hero overlay (title + play buttons, HUD corners) ---------- */
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,0) 70%);
+}
+.hero-hud { position: absolute; inset: 120px 4vw 36% 4vw; z-index: 2; pointer-events: none; }
+.hero-hud i { position: absolute; width: 34px; height: 34px; border: 3px solid rgba(255,255,255,.55); }
+.hero-hud i:nth-child(1) { left: 0; top: 0; border-right: 0; border-bottom: 0; }
+.hero-hud i:nth-child(2) { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.hero-hud i:nth-child(3) { left: 0; bottom: 0; border-right: 0; border-top: 0; }
+.hero-hud i:nth-child(4) { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.hero-copy { position: absolute; z-index: 3; left: 8vw; top: 24%; max-width: 640px; color: #fff; }
+.hero-title {
+  font-size: clamp(48px, 6.4vw, 104px); line-height: .95; font-weight: 400; text-transform: uppercase;
+  text-shadow: 0 6px 0 rgba(0,0,0,.45);
+}
+.hero-title span { display: inline-block; margin-top: .1em; padding: 0 .18em; background: var(--orange); color: #000; transform: rotate(-2deg); }
+.hero-sub { margin: 22px 0 30px; font-size: 18px; line-height: 1.5; color: #ddd; }
+.hero-sub b { color: #fff; }
+.hero-actions { display: flex; gap: 18px; flex-wrap: wrap; }
+.play-btn {
+  display: inline-flex; align-items: center; gap: .6rem; height: 58px; padding: 0 34px;
+  font-family: var(--font-display); font-size: 22px; color: #fff; text-transform: uppercase; text-decoration: none;
+  background: url("../ui/tape-orange.png") center / 100% 100% no-repeat;
+  transition: transform .15s ease;
+}
+.play-btn.alt { color: #000; background-image: url("../ui/tape-white.png"); }
+.play-btn:hover { transform: translateY(-3px) rotate(-1deg); }
+.play-btn .tri { font-size: 14px; animation: blink 1s steps(2) infinite; }
+.hero-scroll {
+  position: absolute; z-index: 3; left: 8vw; bottom: 38%;
+  font-family: var(--pixel); font-size: 10px; color: rgba(255,255,255,.7); letter-spacing: 1px;
+  animation: bob 1.6s ease-in-out infinite;
+}
+@keyframes bob { 50% { transform: translateY(6px); } }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ---------- About: player profile panel ---------- */
+.about .stage-label { margin-bottom: 6px; }
+.stats { gap: 14px; }
+.stat {
+  position: relative; padding: 12px 16px 14px;
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,115,64,.35);
+  clip-path: polygon(0 10px, 10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+  transition: background .25s ease, border-color .25s ease;
+}
+.stat:hover { background: rgba(255,115,64,.1); border-color: var(--orange); }
+.stat dt { font-size: 14px; line-height: 20px; }
+
+/* ---------- Cards: glow + "seen" badge ---------- */
+.card-media img { transition: box-shadow .3s ease, transform .3s ease; }
+.card:hover .card-media img { box-shadow: 0 0 0 3px var(--orange), 0 12px 30px rgba(255,115,64,.35); transform: translateY(-4px); }
+.card:hover .card-overlay { transform: translateY(-4px); }
+.card-overlay { transition: opacity .31s ease-in, transform .3s ease; }
+.card.is-seen .card-media::after {
+  content: "✓ SEEN"; position: absolute; top: 10px; right: 10px; z-index: 2;
+  padding: 6px 8px; font-family: var(--pixel); font-size: 8px; color: #000; background: var(--orange);
+  border-radius: 3px;
+}
+
+/* ---------- Detail page: back button + stage label ---------- */
+.back-btn {
+  position: fixed; top: 22px; right: 3vw; z-index: 100;
+  display: inline-flex; align-items: center; gap: .5rem; height: 46px; padding: 0 22px;
+  font-family: var(--font-display); font-size: 18px; color: #000; text-decoration: none; text-transform: uppercase;
+  background: url("../ui/tape-white.png") center / 100% 100% no-repeat;
+}
+.back-btn:hover { color: var(--orange-2); }
+.game-about-text .stage-label { justify-content: center; }
+
+/* ---------- HUD (XP bar + sound) ---------- */
+.hud {
+  position: fixed; left: 18px; bottom: 18px; z-index: 150;
+  display: flex; align-items: center; gap: 10px;
+  font-family: var(--pixel); font-size: 10px; color: #fff;
+}
+.hud-xp {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  background: rgba(0,0,0,.82); border: 2px solid var(--orange); border-radius: 4px;
+  box-shadow: 0 4px 0 rgba(0,0,0,.4);
+}
+.hud-lv b { color: var(--orange); font-weight: 400; }
+.hud-bar { position: relative; width: 120px; height: 10px; background: #2a2622; border: 1px solid #5a4a3a; }
+.hud-bar i {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 0;
+  background: repeating-linear-gradient(90deg, var(--orange) 0 8px, #ffa47f 8px 10px);
+  transition: width .15s linear;
+}
+.hud-pct { min-width: 34px; text-align: right; opacity: .8; }
+.hud-sound {
+  padding: 10px 12px; border: 2px solid #fff; border-radius: 4px; cursor: pointer;
+  font: inherit; color: #fff; background: rgba(0,0,0,.82);
+}
+.hud-sound[aria-pressed="true"] { border-color: var(--orange); color: var(--orange); }
+.hud.pulse .hud-xp { animation: hud-pulse .6s ease; }
+@keyframes hud-pulse { 30% { transform: scale(1.12); box-shadow: 0 0 24px var(--orange); } }
+
+/* ---------- Toasts ---------- */
+.toasts { position: fixed; right: 18px; bottom: 18px; z-index: 160; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+.toast {
+  display: flex; align-items: center; gap: 12px; max-width: 360px; padding: 12px 16px;
+  background: #0d0d0d; border: 2px solid var(--orange); border-radius: 4px; color: #fff;
+  box-shadow: 0 6px 0 rgba(0,0,0,.45);
+  transform: translateX(120%); transition: transform .35s cubic-bezier(.2,1.4,.4,1);
+}
+.toast.show { transform: none; }
+.toast-icon {
+  flex: 0 0 34px; height: 34px; display: grid; place-items: center;
+  background: var(--orange); color: #000; font-size: 16px; border-radius: 3px;
+}
+.toast-achievement { border-color: var(--gold); }
+.toast-achievement .toast-icon { background: var(--gold); }
+.toast small { display: block; font-family: var(--pixel); font-size: 9px; color: var(--orange); margin-bottom: 6px; }
+.toast-achievement small { color: var(--gold); }
+.toast strong { display: block; font-family: var(--font-display); font-size: 17px; font-weight: 400; line-height: 1.2; }
+
+/* ---------- Custom cursor ---------- */
+.has-cursor, .has-cursor a, .has-cursor button, .has-cursor [data-lightbox], .has-cursor label { cursor: none; }
+.has-cursor input, .has-cursor textarea { cursor: text; }
+.cursor-dot, .cursor-ring { position: fixed; left: 0; top: 0; z-index: 10000; pointer-events: none; }
+.cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--orange); border-radius: 50%; }
+.cursor-ring {
+  width: 34px; height: 34px; margin: -17px 0 0 -17px;
+  border: 2px solid rgba(255,255,255,.85); border-radius: 50%;
+  transition: width .2s ease, height .2s ease, margin .2s ease, border-color .2s ease, background .2s ease;
+  mix-blend-mode: difference;
+}
+.cursor-ring::before, .cursor-ring::after {   /* crosshair ticks */
+  content: ""; position: absolute; background: rgba(255,255,255,.85);
+}
+.cursor-ring::before { left: 50%; top: -7px; width: 2px; height: 6px; margin-left: -1px; box-shadow: 0 40px 0 rgba(255,255,255,.85); }
+.cursor-ring::after { top: 50%; left: -7px; height: 2px; width: 6px; margin-top: -1px; box-shadow: 40px 0 0 rgba(255,255,255,.85); }
+.cursor-ring.hot { width: 54px; height: 54px; margin: -27px 0 0 -27px; border-color: var(--orange); background: rgba(255,115,64,.12); mix-blend-mode: normal; }
+.cursor-ring.hot::before { box-shadow: 0 60px 0 rgba(255,255,255,.85); }
+.cursor-ring.hot::after { box-shadow: 60px 0 0 rgba(255,255,255,.85); }
+.cursor-ring.down { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
+.cursor-dot.hide, .cursor-ring.hide { opacity: 0; }
+.spark {
+  position: fixed; z-index: 10000; pointer-events: none; color: var(--orange);
+  font-size: 14px; margin: -8px 0 0 -6px; text-shadow: 0 0 6px rgba(255,115,64,.8);
+  animation: spark .6s ease-out forwards;
+}
+@keyframes spark { to { transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0; } }
+
+/* ---------- Press Start screen ---------- */
+.is-loading body { overflow: hidden; }
+.press-start {
+  position: fixed; inset: 0; z-index: 20000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+  background: #000; color: #fff; cursor: pointer;
+  transition: opacity .6s ease, transform .6s ease;
+}
+.press-start::after {   /* CRT scanlines */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px);
+}
+.press-start img { width: 90px; animation: bob 1.6s ease-in-out infinite; }
+.ps-title { font-family: var(--font-display); font-size: clamp(36px, 5vw, 64px); text-transform: uppercase; }
+.ps-title span { color: var(--orange); }
+.ps-loading { display: flex; flex-direction: column; align-items: center; gap: 12px; font-family: var(--pixel); font-size: 11px; }
+.ps-bar { width: min(360px, 70vw); height: 18px; padding: 3px; border: 3px solid #fff; }
+.ps-fill { display: block; height: 100%; width: 0; background: repeating-linear-gradient(90deg, var(--orange) 0 12px, #000 12px 14px); }
+.ps-start { font-family: var(--pixel); font-size: 14px; color: var(--orange); opacity: 0; letter-spacing: 2px; }
+.ps-hint { font-family: var(--pixel); font-size: 9px; color: #888; opacity: 0; }
+.press-start.ready .ps-loading { display: none; }
+.press-start.ready .ps-start { opacity: 1; animation: blink 1s steps(2) infinite; }
+.press-start.ready .ps-hint { opacity: 1; }
+.press-start.leave { opacity: 0; transform: scale(1.08); pointer-events: none; }
+
+/* ---------- Game layer responsive ---------- */
+@media (max-width: 991px) {
+  .hero-copy { top: 18%; }
+  .hero-sub { font-size: 15px; margin: 14px 0 20px; }
+  .play-btn { height: 48px; font-size: 18px; padding: 0 24px; }
+  .hero-scroll, .hero-hud { display: none; }
+  .back-btn { top: 14px; right: 70px; height: 40px; font-size: 15px; }
+}
+@media (max-width: 767px) {
+  .hero::before { display: none; }
+  .hero-copy { position: relative; left: auto; top: auto; max-width: none; padding: 28px 6vw 36px; background: #000; }
+  .hero-title { font-size: 44px; }
+  .hud { left: 10px; bottom: 10px; font-size: 8px; gap: 6px; }
+  .hud-xp { padding: 7px 8px; gap: 6px; }
+  .hud-bar { width: 64px; height: 8px; }
+  .hud-sound { padding: 7px 8px; }
+  .toasts { left: 10px; right: 10px; bottom: 56px; align-items: stretch; }
+  .toast { max-width: none; }
+  .back-btn { right: 64px; }
+}
+@media (max-width: 767px) { .hero-mobile { display: none; } .hero video { margin-top: 0; } }
+
+/* hero overlay v2: video already shows the name, keep overlay small, bottom-left */
+.hero::before { background: radial-gradient(ellipse 55% 45% at 0% 70%, rgba(0,0,0,.75), rgba(0,0,0,0) 70%); }
+.hero-copy { top: auto; bottom: 25%; left: 8vw; }
+.hero-copy .stage-label { margin-bottom: 14px; }
+.hero-scroll { left: auto; right: 8vw; bottom: 30%; }
+@media (max-width: 991px) {
+  .hero-copy { bottom: 30%; }
+  .hero-scroll { display: none; }
+}
+.play-btn:not(.alt) { background: var(--orange); clip-path: polygon(3% 0, 100% 6%, 97% 100%, 0 92%); color: #000; }
+/* loader only appears when the head boot script flags a first visit */
+.press-start { display: none; }
+.ps-on .press-start { display: flex; }

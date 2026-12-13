@@ -1,0 +1,31 @@
+/* ==========================================================================
+   Intro screen ("Girl Makes Games" loading + PRESS START), home page only.
+   Stand-alone copy of the game layer's loader, used when GAME_LAYER is off.
+   ========================================================================== */
+:root { --pixel: "Press Start 2P", monospace; }
+.is-loading body { overflow: hidden; }
+.press-start {
+  position: fixed; inset: 0; z-index: 20000;
+  display: none; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+  background: #000; color: #fff; cursor: pointer;
+  transition: opacity .6s ease, transform .6s ease;
+}
+.ps-on .press-start { display: flex; }   /* head boot script decides whether to show it */
+.press-start::after {   /* CRT scanlines */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px);
+}
+.press-start img { width: 90px; animation: ps-bob 1.6s ease-in-out infinite; }
+.ps-title { margin: 0; font-family: var(--font-display); font-size: clamp(36px, 5vw, 64px); text-transform: uppercase; }
+.ps-title span { color: var(--orange); }
+.ps-loading { display: flex; flex-direction: column; align-items: center; gap: 12px; font-family: var(--pixel); font-size: 11px; }
+.ps-bar { width: min(360px, 70vw); height: 18px; padding: 3px; border: 3px solid #fff; }
+.ps-fill { display: block; height: 100%; width: 0; background: repeating-linear-gradient(90deg, var(--orange) 0 12px, #000 12px 14px); }
+.ps-start { margin: 0; font-family: var(--pixel); font-size: 14px; color: var(--orange); opacity: 0; letter-spacing: 2px; }
+.ps-hint { margin: 0; font-family: var(--pixel); font-size: 9px; color: #888; opacity: 0; }
+.press-start.ready .ps-loading { display: none; }
+.press-start.ready .ps-start { opacity: 1; animation: ps-blink 1s steps(2) infinite; }
+.press-start.ready .ps-hint { opacity: 1; }
+.press-start.leave { opacity: 0; transform: scale(1.08); pointer-events: none; }
+@keyframes ps-bob { 50% { transform: translateY(6px); } }
+@keyframes ps-blink { 50% { opacity: 0; } }
