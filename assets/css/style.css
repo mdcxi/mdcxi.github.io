@@ -131,7 +131,7 @@ h1, h2, h3 { font-family: var(--font-display); }
   background: #000; color: #fff;
 }
 .about::before {
-  content: ""; position: absolute; z-index: 1; left: 0; right: 0; top: calc(-47% - 45px); height: 32vw;   /* -45px = 47% of the 96px top padding removed, so the wave stays where it was */
+  content: ""; position: absolute; z-index: 1; left: 0; right: 0; top: -18.6vw; height: 32vw;   /* tied to the width (like the hero), so the wave sits the same on every screen size */
   background: url("../ui/wave-about.svg") center top / cover no-repeat;
   pointer-events: none;
 }
@@ -456,9 +456,7 @@ h1, h2, h3 { font-family: var(--font-display); }
   .main-nav a { font-size: 2rem; line-height: 1.2; }
   .nav-open .main-nav { opacity: 1; visibility: visible; }
 
-  .hero { position: relative; }
   .about { display: block; height: auto; padding: 3rem 6vw; }
-  .about::before { top: -18%; }
   .about-photo { width: 60%; max-width: 405px; height: auto; aspect-ratio: 405 / 500; margin: 0 auto 2rem; }
   .about-text { padding: 0; }
 
@@ -488,16 +486,7 @@ h1, h2, h3 { font-family: var(--font-display); }
 
 @media (max-width: 767px) {
   .brand { width: 44px; }
-  .hero { height: auto; }
-  .hero video { position: relative; height: auto; aspect-ratio: 16 / 9; }
-  .hero-mobile {
-    display: flex; align-items: center; justify-content: center; gap: .5rem;
-    background: #fff; padding: 90px 5vw 1.5rem;
-  }
-  .hero-mobile img { width: 45%; max-width: 260px; }
-  .hero-mobile h1 { font-size: 7vw; line-height: 1.2; color: #181716; font-weight: 400; white-space: nowrap; }
-  .hero-mobile h1 span { background: #181716; color: #fff; padding: 0 .75rem; border-radius: .2rem; }
-  .about::before { display: none; }
+  /* phones use the desktop hero as-is (sticky full video + wave into About), just scaled down */
   .section-title { font-size: 48px; line-height: 48px; }
   .divider { margin-bottom: 32px; }
   .card-grid { grid-template-columns: repeat(2, 1fr); gap: 4vw; }
@@ -770,3 +759,22 @@ a.dl-btn:active img { transform: rotate(6deg); }
 @keyframes hero-tape { from { opacity: 0; transform: translate3d(0, 30px, 0) rotate(-9deg) scaleX(.3); } }
 @media (prefers-reduced-motion: reduce) { .page-detail .game-hero video, .page-detail .gl-main, .page-detail .gl-sub, .page-detail .dl-btn { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .fx2 { opacity: 1 !important; transform: none !important; transition: none !important; } }
+
+/* ---------- Large screens (big PC monitors): let the detail-page screenshots grow with the width ---------- */
+@media (min-width: 1600px) { .is-portrait .media-wrap { max-width: 62vw; } }
+
+/* Scroll FX start elements off to the side; clip that so phones never get a sideways scroll.
+   (clip, not hidden: hidden would break the sticky hero) */
+main { overflow-x: clip; }
+
+/* ---------- Very wide screens (2K / 4K monitors): keep About readable and in proportion ---------- */
+@media (min-width: 1921px) {
+  .about { justify-content: center; }
+  .about-photo { width: 22vw; max-width: 560px; height: auto; aspect-ratio: 405 / 500; }
+  .about-text { flex: 0 1 1150px; padding: 0 0 0 4vw; }
+  .about-title { font-size: 54px; line-height: 64px; }
+  .about-body { font-size: 20px; line-height: 1.7; }
+  .stat dt { font-size: 20px; line-height: 32px; }
+  .stat dd { font-size: 58px; line-height: 1; }
+  .form-card { width: min(720px, 34vw); }
+}

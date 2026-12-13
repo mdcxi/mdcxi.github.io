@@ -164,7 +164,7 @@ def build_home():
       </video>
       <!--G--><div class="hero-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="hero-copy">
-        <!--G--><p class="stage-label">Stage 00 · Player 1</p><!--/G-->
+        <p class="stage-label">Stage 00 · Player 1</p>
         <div class="hero-actions">
           <a class="play-btn" href="#games"><span class="tri">▶</span> Play</a>
           <a class="play-btn alt" href="#contact">Contact</a>
