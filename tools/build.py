@@ -42,6 +42,7 @@ def _v(rel):
     except OSError: return "0"
 
 INTRO_CSS = '  <link rel="stylesheet" href="assets/css/intro.css?v=' + _v("assets/css/intro.css") + '">\n'
+INTRO_CSS += '  <link rel="preload" as="image" href="assets/ui/loading-room.jpg" fetchpriority="high">\n'
 GAME_CSS = '  <link rel="stylesheet" href="{}assets/css/game.css?v=' + _v("assets/css/game.css") + '">\n'
 
 
@@ -141,12 +142,13 @@ def build_home():
         "page-home",
     )
     if GAME_LAYER or INTRO:
-      html += f"""  <div class="press-start" role="dialog" aria-label="Press start">
-    <img src="{site['logo']}" alt="">
-    <p class="ps-title">Girl Makes <span>Games</span></p>
-    <div class="ps-loading"><span class="ps-bar"><span class="ps-fill"></span></span><span>LOADING <span class="ps-pct">0%</span></span></div>
-    <p class="ps-start">PRESS START</p>
-    <p class="ps-hint">click or press any key</p>
+      html += f"""  <div class="press-start" role="dialog" aria-label="Loading">
+    <div class="ps-spinner" aria-hidden="true">{"<i></i>" * 8}</div>
+    <div class="ps-stage">
+      <figure class="ps-art"><img src="assets/ui/loading-room.jpg" alt=""><i class="ps-tape a"></i><i class="ps-tape b"></i></figure>
+      <p class="ps-title">Girl Makes <span class="ps-hl">Games</span></p>
+      <div class="ps-loading"><span class="ps-bar"><span class="ps-fill"></span><img class="ps-runner" src="assets/ui/games-1.gif" alt=""></span><span class="ps-label">LOADING <span class="ps-pct">0%</span></span></div>
+    </div>
   </div>
 """
     html += brand("", "#top") + nav()

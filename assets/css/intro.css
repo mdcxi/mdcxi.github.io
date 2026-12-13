@@ -1,31 +1,104 @@
 /* ==========================================================================
-   Intro screen ("Girl Makes Games" loading + PRESS START), home page only.
-   Stand-alone copy of the game layer's loader, used when GAME_LAYER is off.
+   Intro screen ("Girl Makes Games" loading), home page only.
+   Used when GAME_LAYER is off. Page scroll is locked while it is up.
    ========================================================================== */
 :root { --pixel: "Press Start 2P", monospace; }
-.is-loading body { overflow: hidden; }
+html.is-loading, html.is-loading body { overflow: hidden; overscroll-behavior: none; }
+
 .press-start {
   position: fixed; inset: 0; z-index: 20000;
-  display: none; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
-  background: #000; color: #fff; cursor: pointer;
-  transition: opacity .6s ease, transform .6s ease;
+  display: none; align-items: center; justify-content: center;
+  --ps-bg: #f5f0ed;
+  background: var(--ps-bg);
+  color: #2b2320; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none;
+  transition: transform .85s cubic-bezier(.7, 0, .25, 1);
 }
 .ps-on .press-start { display: flex; }   /* head boot script decides whether to show it */
-.press-start::after {   /* CRT scanlines */
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px);
+.press-start::before {  /* torn edge hanging under the panel, seen while it slides up */
+  content: ""; position: absolute; left: 0; right: 0; top: calc(100% - 1px); height: clamp(34px, 3.6vw, 70px);
+  background: var(--ps-bg); transform: scaleY(-1);
+  -webkit-mask: url("../ui/edge-hero.svg") center top / 100% 100% no-repeat;
+          mask: url("../ui/edge-hero.svg") center top / 100% 100% no-repeat;
 }
-.press-start img { width: 90px; animation: ps-bob 1.6s ease-in-out infinite; }
-.ps-title { margin: 0; font-family: var(--font-display); font-size: clamp(36px, 5vw, 64px); text-transform: uppercase; }
-.ps-title span { color: var(--orange); }
-.ps-loading { display: flex; flex-direction: column; align-items: center; gap: 12px; font-family: var(--pixel); font-size: 11px; }
-.ps-bar { width: min(360px, 70vw); height: 18px; padding: 3px; border: 3px solid #fff; }
-.ps-fill { display: block; height: 100%; width: 0; background: repeating-linear-gradient(90deg, var(--orange) 0 12px, #000 12px 14px); }
-.ps-start { margin: 0; font-family: var(--pixel); font-size: 14px; color: var(--orange); opacity: 0; letter-spacing: 2px; }
-.ps-hint { margin: 0; font-family: var(--pixel); font-size: 9px; color: #888; opacity: 0; }
-.press-start.ready .ps-loading { display: none; }
-.press-start.ready .ps-start { opacity: 1; animation: ps-blink 1s steps(2) infinite; }
-.press-start.ready .ps-hint { opacity: 1; }
-.press-start.leave { opacity: 0; transform: scale(1.08); pointer-events: none; }
-@keyframes ps-bob { 50% { transform: translateY(6px); } }
-@keyframes ps-blink { 50% { opacity: 0; } }
+.press-start.leave { transform: translate3d(0, calc(-100% - 80px), 0); pointer-events: none; }
+
+/* until the picture and fonts are ready: dot spinner, everything else waits (hidden, animations paused) */
+.ps-spinner { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; transition: opacity .25s ease; }
+.ps-spinner i {
+  position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%;
+  background: #555; opacity: .15; animation: ps-dot .96s linear infinite;
+}
+.ps-spinner i:nth-child(1) { transform: rotate(0deg)   translateY(-19px); animation-delay: -.84s; }
+.ps-spinner i:nth-child(2) { transform: rotate(45deg)  translateY(-19px); animation-delay: -.72s; }
+.ps-spinner i:nth-child(3) { transform: rotate(90deg)  translateY(-19px); animation-delay: -.60s; }
+.ps-spinner i:nth-child(4) { transform: rotate(135deg) translateY(-19px); animation-delay: -.48s; }
+.ps-spinner i:nth-child(5) { transform: rotate(180deg) translateY(-19px); animation-delay: -.36s; }
+.ps-spinner i:nth-child(6) { transform: rotate(225deg) translateY(-19px); animation-delay: -.24s; }
+.ps-spinner i:nth-child(7) { transform: rotate(270deg) translateY(-19px); animation-delay: -.12s; }
+.ps-spinner i:nth-child(8) { transform: rotate(315deg) translateY(-19px); animation-delay: 0s; }
+@keyframes ps-dot { 0% { opacity: .9; } 100% { opacity: .15; } }
+.press-start.art-ready .ps-spinner { opacity: 0; pointer-events: none; }
+.press-start:not(.art-ready) .ps-stage { visibility: hidden; }
+.press-start:not(.art-ready) .ps-stage, .press-start:not(.art-ready) .ps-stage * { animation-play-state: paused !important; }
+
+.ps-stage { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 22px; padding: 0 5vw; }
+
+/* the illustration, pinned like a photo with two pieces of tape */
+.ps-art {
+  position: relative; margin: 0; width: min(400px, 76vw, 52vh);
+  border: 8px solid #fff; border-radius: 14px; background: #fff;
+  box-shadow: 0 18px 40px rgba(60, 40, 30, .22), 0 2px 6px rgba(60, 40, 30, .15);
+  transform: rotate(-2.5deg);
+  transform-origin: 50% 0;   /* hangs from the tape: drops in, swings, then sways gently */
+  animation: ps-art-drop 1.3s ease-out .1s backwards, ps-sway 5s ease-in-out 1.4s infinite;
+}
+.ps-art img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.ps-tape {
+  position: absolute; width: 130px; height: 34px; top: -16px;
+  background: url("../ui/tape-yellow.png") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .35));
+  animation: ps-tape .35s ease-out backwards;
+}
+.ps-tape.a { left: -34px; transform: rotate(-30deg); animation-delay: .45s; }
+.ps-tape.b { right: -34px; transform: rotate(26deg); animation-delay: .55s; }
+
+.ps-title {
+  margin: 4px 0 0; font-family: var(--font-display); font-size: clamp(38px, 5vw, 70px); line-height: 1;
+  text-transform: uppercase; letter-spacing: 1px; color: #2b2320; text-shadow: 0 3px 0 rgba(43, 35, 32, .12);
+}
+.ps-hl { color: var(--orange); }
+.ps-ch { display: inline-block; animation: ps-drop .55s cubic-bezier(.3, 1.6, .5, 1) backwards; }
+
+.ps-loading { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 30px; animation: ps-fade .4s ease 1s backwards; }
+.ps-bar {
+  position: relative; display: block; width: min(420px, 72vw); height: 26px; padding: 4px;
+  border: 3px solid #2b2320; border-radius: 8px; background: #fff;
+}
+.ps-fill {
+  display: block; height: 100%; width: 0; border-radius: 3px;
+  background: repeating-linear-gradient(-45deg, var(--orange) 0 10px, #ff9a6e 10px 20px);
+  background-size: 28px 100%; animation: ps-stripes .6s linear infinite;
+}
+.ps-runner {   /* the little robots ride along the bar */
+  position: absolute; bottom: calc(100% + 2px); left: var(--p, 0%); height: 40px; width: auto;
+  transform: translateX(-50%); image-rendering: pixelated;
+}
+.ps-label { font-family: var(--font-display); font-size: 18px; letter-spacing: 2px; color: #6b5f57; }
+
+@keyframes ps-art-drop {
+  0%   { opacity: 0; transform: translate3d(0, -110vh, 0) rotate(-14deg); animation-timing-function: cubic-bezier(.5, 0, .9, .5); }
+  30%  { opacity: 1; transform: translate3d(0, 0, 0) rotate(9deg); }
+  48%  { transform: rotate(-8deg); }
+  64%  { transform: rotate(4deg); }
+  80%  { transform: rotate(-4deg); }
+  100% { transform: rotate(-2.5deg); }
+}
+@keyframes ps-sway   { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(-1deg); } }
+@keyframes ps-tape   { from { opacity: 0; translate: 0 -24px; } }
+@keyframes ps-drop   { from { opacity: 0; transform: translate3d(0, -60px, 0) rotate(-12deg); } }
+@keyframes ps-fade   { from { opacity: 0; } }
+@keyframes ps-stripes { to { background-position: 28px 0; } }
+
+@media (max-width: 767px) {
+  .ps-tape { width: 90px; height: 26px; }
+}
